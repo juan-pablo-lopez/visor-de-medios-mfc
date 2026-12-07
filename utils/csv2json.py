@@ -4,9 +4,9 @@ import os
 from math import log10, floor
 
 # ==== CONFIGURACIÓN ====
-CSV_FILE = "tema-7.csv"   # ruta al archivo CSV de entrada
-OUTPUT_PREFIX = "tema-7-" # prefijo para los archivos generados
-OUTPUT_DIR = "tema-7"     # carpeta donde se guardarán los archivos
+CSV_FILE = "tema-11.csv"   # ruta al archivo CSV de entrada
+OUTPUT_PREFIX = "tema-11-" # prefijo para los archivos generados
+OUTPUT_DIR = "tema-11"     # carpeta donde se guardarán los archivos
 # ========================
 
 # Crear carpeta de salida si no existe
